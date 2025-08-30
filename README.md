@@ -32,9 +32,11 @@ pong-game/
 ## 🏆 Winning Condition
 The first player to score 10 points wins. After the game ends, the screen will display the winner and the message: "Press 'R' to Restart".
 ## 📸 Screenshots
-Add screenshots of your game here. Example:
+Start Screen:
 ![Start Screen](start.png)
+Gameplay:
 ![Gameplay](gameplay.png)
+Winner Screen:
 ![Winner Screen](restart.png)
 ## 🛠️ Built With
 - Python 3
